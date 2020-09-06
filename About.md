@@ -1,4 +1,4 @@
-[Back to Home](https://github.com/bluelhf/Partics/)
+[Back to Home](https://github.com/bluelhf/Partics/wiki/Home)
 ### What even is Partics?
 
 Partics is a [PaperMC](https://papermc.io/) plugin for creating persistent particle effects in Minecraft.
